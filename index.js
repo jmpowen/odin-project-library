@@ -25,8 +25,26 @@ function addBookToLibrary(book) {
   if (book.numOfPages === undefined || book.numOfPages === null) {
     throw Error("You must have a number of pages for this book.")
   }
-  if (book.haveRead === undefined || book.numOfPages === null) {
+  if (book.haveRead === undefined || book.haveRead === null) {
     book.haveRead = false;
   }
   myLibrary.push(new Book(book.title, book.author, book.numOfPages, book.haveRead))
+  console.log(`${book.title} added!`)
 }
+
+const got = new Book("Game Of Thrones", "George R.R. Martin", 342, true);
+const hpatss = new Book("Harry Potter and the Sorcerer's Stone", "J.K. Rowling", 198, true);
+const prophet = new Book("Prophet", "Sin Blache", 242, false);
+
+addBookToLibrary(got);
+addBookToLibrary(hpatss);
+addBookToLibrary(prophet);
+
+const cardsWrapper = document.querySelector('.cards-wrapper');
+const addBookBtn = document.querySelector('.add-book');
+
+const titleInput = document.querySelector('.title');
+const authorInput = document.querySelector('.author');
+const numOfPagesInput = document.querySelector('.pages');
+const haveReadInput = document.querySelector('.haveRead');
+const submitBook = document.querySelector('.submit-book');
