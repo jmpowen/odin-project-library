@@ -29,3 +29,16 @@ dialog {
   position: absolute;
   margin: auto;
 }
+
+section {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.book-card {
+  border: 1px solid black;
+  padding: 1rem;
+  margin: 1rem;
+  box-shadow: 5px 5px 5px black;
+  width: 150px;
+}

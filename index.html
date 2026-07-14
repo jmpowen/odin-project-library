@@ -10,7 +10,7 @@
 <body>
   <header>
     <h1>This is my library</h1>
-    <button command="show-modal" commandfor="new-book-dialog" class="add-book">Add New Book</button>
+    <button command="show-modal" commandfor="new-book-dialog" id="add-book">Add New Book</button>
     <dialog id="new-book-dialog" closedby="any">
       <form action="">
         <div>
@@ -29,11 +29,12 @@
           <label for="haveRead">Have you read it?</label>
           <input type="checkbox" name="haveRead" id="haveRead">
         </div>
-        <button class="submit-book">Submit</button>
+        <button id="submit-book">Submit</button>
+        <p id="error-message"></p>
       </form>
     </dialog>
   </header>
-  <section class="cards-wrapper">
+  <section id="cards-wrapper">
     <!--This should display the books in my library-->
   </section>
   
